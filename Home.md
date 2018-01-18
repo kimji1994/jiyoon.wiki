@@ -1,11 +1,12 @@
-#include <iostream> 
-using namespace std;
+**#include <iostream> **
+**using namespace std;**
 
-1. iostream 이라는 헤더파일 사용
-cout 함수를 사용하기 위해 **"iostream"(input/output stream** 이라는 뜻입니다.) 헤더파일을 인용한 것입니다
+**1. iostream 이라는 헤더파일 사용**
+
+cout 함수를 사용하기 위해 **"iostream"(input/output stream** 이라는 뜻) 인용
 
 
-2. 이름공간(namespace)
+**2. 이름공간(namespace)**
 * namespace std : 표준 네임 스페이스 사용
 
 * 소속을 나타냄 - 변수 이름이나 함수 이름과 같이 명칭을 사용하는 공간
