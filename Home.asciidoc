@@ -23,7 +23,7 @@ A,B namespace 에서 각각 ABC()라는 함수를 만들었을때
 A::ABC()
 B::ABC() 
 +
-+ namespace A_RANGE{ int score =100 }
++namespace A_RANGE{ int score =100 }
 
 int main () 
 
