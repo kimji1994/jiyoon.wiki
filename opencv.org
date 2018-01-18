@@ -41,6 +41,14 @@ image.empty() 비어있으면 1 반환
 data=image.at<cv::Vec3v>(i,j)[channel]
 <cv::픽셀의 데이터속성(자료형,벡터의 개수)>(픽셀좌표위치)[B->0,G->1,R->2--접근하고자하는 채널]
 
+//Get values
+
+int value = image.at<Vec3b>(y,x)[c];
+
+//Set values
+
+image.at<Vec3b>(y,x)[c] = 100;
+
 
 
 픽셀당 8 bit 할당 ->즉 각 픽셀은 0-255값 가질수 ㅇㅇ
