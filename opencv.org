@@ -27,15 +27,20 @@ Mat M(2,2, CV_8UC3, Scalar(0,0,255));
 
 <이미지 정보 확인>
 image라는 MAT 클래스 생성했을 경우 정보확인
+#+BEGIN_QUOTE
 image.channels() 채널 수 컬러=3, 흑백=1
 image.rows()
 image.cols()
 image.total() 총 픽셀수 가로*세로
 image.empty() 비어있으면 1 반환
 
-  MAT.at -> 영상에서 특정한 위치의 픽셀값에 접근하기위한 함수
+#+END_QUOTE
+
+<픽셀 접근 방식>
+  MAT.at -> 영상에서 특정한 위치의 픽셀값에 접근하기위한 함수 at(intx,inty)
 data=image.at<cv::Vec3v>(i,j)[channel]
 <cv::픽셀의 데이터속성(자료형,벡터의 개수)>(픽셀좌표위치)[B->0,G->1,R->2--접근하고자하는 채널]
+
 
 
 픽셀당 8 bit 할당 ->즉 각 픽셀은 0-255값 가질수 ㅇㅇ
