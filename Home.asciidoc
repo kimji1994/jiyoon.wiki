@@ -25,14 +25,9 @@ B::ABC()
 
 ----
 namespace A_RANGE{ int score =100 }
-
 int main () 
-
 { int score = 200;
-
 cout << "standard score : " << std::score << endl; 
-
 cout << "A_RANGE score : " << A_RANGE::score << endl;
-
 }
 ----
