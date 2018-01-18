@@ -17,6 +17,13 @@ cout 함수를 사용하기 위해 **"iostream"(input/output stream** 이라는 
 
 * namespace가 하나의 객체 단위
 
-A,B 라이브러리에서 각각 ABC()라는 함수를 만들었을때 
+A,B namespace 에서 각각 ABC()라는 함수를 만들었을때 
 A::ABC()
 B::ABC() 
++
++ namespace A_RANGE{ int score =100 }
+int main () 
+{ int score = 200;
+cout << "standard score : " << std::score << endl; 
+cout << "A_RANGE score : " << A_RANGE::score << endl;
+}
