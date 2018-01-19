@@ -122,3 +122,12 @@ int ABC(int inputA, double intputB)
 ()내-> 함수에 전달해야하는 값
 int ABC 함수의 반환형
 반환값이 없다면 void 사용
+
+
+
+main(int argc, char* argv[])
+에서
+
+argc 는, 프로그램을 실행할 때 지정해 준 "명령행 옵션"의 "개수"가 저장되는 곳입니다.
+
+argv 는, 프로그램을 실행할 때 지정해 준 "명령행 옵션의 문자열들"이 실제로 저장되는 배열입니다.
