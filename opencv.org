@@ -53,3 +53,7 @@ image.at<Vec3b>(y,x)[c] = 100;
 
 픽셀당 8 bit 할당 ->즉 각 픽셀은 0-255값 가질수 ㅇㅇ
 색 사용에 따라 채널 수 결정
+
+opencv는 관련 기능을 묶은 여러 모듈로 구성
+core, highgui,imgproc,features2d, objdetect, video,gpu, ml
+#include <opencv2/highgui/highgui.hpp> 와 같이 표현
